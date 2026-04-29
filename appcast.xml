@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Fichero</title>
+    <link>https://github.com/dtubb/fichero-releases</link>
+    <description>Auto-update feed for Fichero</description>
+    <language>en</language>
+
+    <!--
+      Each release adds a new <item> at the top. Sparkle compares
+      sparkle:version (the build number / date string) against what the
+      installed app reports. Higher = newer.
+
+      sparkle:edSignature is produced by `sign_update <DMG>` against the
+      EdDSA private key in Daniel's login Keychain.
+    -->
+
+  </channel>
+</rss>
